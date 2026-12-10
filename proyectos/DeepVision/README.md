@@ -13,6 +13,6 @@ Aplicación clínica y modelo de aprendizaje profundo basado en el ensamble **Ef
 ## Cómo Ejecutar el Notebook en Kaggle
 
 1. Descarga `deepvision-app-final.ipynb` e impórtalo en **Kaggle Notebooks** (`File > Import Notebook`).
-2. En el panel derecho (**Input > + Add Input**), vincula los datasets correspondientes (`Basemodelo` y `Basemodelo6`).
+2. En el panel derecho (**Input > + Add Input**), selecciona la pestaña/filtro **Datasets**, busca **`Basemodelo`** y **`Basemodelo6`**, agrégalos con el botón **`+`**.
 3. No requiere GPU obligatoria para ejecutar la aplicación (funciona en el entorno estándar de Kaggle; solo es opcional si se realizan entrenamientos pesados o lotes extensos).
 4. Ejecuta las celdas en orden (**Run All**) para iniciar la interfaz de **Gradio**, revisar métricas y generar reportes en PDF.
